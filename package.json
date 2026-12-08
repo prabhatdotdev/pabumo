@@ -1,0 +1,29 @@
+{
+  "name": "pabumo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/desktop"
+  ],
+  "scripts": {
+    "pabumo": "node scripts/pabumo.mjs",
+    "test:launcher": "node --test scripts/pabumo.test.mjs",
+    "test:desktop": "npm run test --workspace=@pabumo/desktop",
+    "desktop:prepare": "node apps/desktop/scripts/prepare.mjs",
+    "desktop": "npm run desktop:prepare && npm run start --workspace=@pabumo/desktop",
+    "desktop:package": "npm run package --workspace=@pabumo/desktop",
+    "desktop:make": "npm run make --workspace=@pabumo/desktop",
+    "dev": "npm run dev --workspace=@pabumo/web",
+    "build": "npm run build --workspace=@pabumo/web",
+    "start": "npm run start --workspace=@pabumo/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:web": "npm run test --workspace=@pabumo/web",
+    "test:engine": "cd services/fix-engine && ./mvnw test",
+    "engine": "cd services/fix-engine && ./mvnw -q -DskipTests package && \"${JAVA_HOME:+$JAVA_HOME/bin/}java\" -jar target/pabumo-engine-0.1.0.jar"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "license": "Apache-2.0"
+}

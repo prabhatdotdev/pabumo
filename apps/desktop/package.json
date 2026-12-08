@@ -1,0 +1,31 @@
+{
+  "name": "@pabumo/desktop",
+  "productName": "Pabumo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local FIX message testing workspace",
+  "author": "InsyticLabs",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "entry.mjs",
+  "engines": {
+    "node": ">=24.14.1"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-help.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "start": "electron-forge start",
+    "package": "electron-forge package --platform=darwin --arch=arm64",
+    "make": "electron-forge make --platform=darwin --arch=arm64"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "8.0.1",
+    "@electron-forge/maker-zip": "8.0.1",
+    "@types/node": "^24.0.0",
+    "electron": "45.2.1",
+    "marked": "18.0.2",
+    "plist": "3.1.1",
+    "typescript": "7.0.2"
+  }
+}

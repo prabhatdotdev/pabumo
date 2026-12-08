@@ -1,0 +1,47 @@
+Pabumo engine 0.1.0 - packaged third-party components
+
+These notices identify dependency terms; they do not modify those terms.
+
+QuickFIX/J core, base and FIX 4.4 messages 3.0.2
+  QuickFIX Software License, Version 1.0: META-INF/licenses/QuickFIX-1.0.txt
+  This includes the bundled FIX44.xml and FIX44.modified.xml resources.
+  Upstream: https://github.com/quickfix-j/quickfixj/tree/QFJ_RELEASE_3_0_2
+
+Apache MINA core 2.2.9
+  Apache License, Version 2.0: META-INF/licenses/Apache-2.0.txt
+  Its original NOTICE contribution is retained in META-INF/NOTICE.
+  Upstream: https://mina.apache.org/
+
+HikariCP 4.0.3
+  Apache License, Version 2.0: META-INF/licenses/HikariCP-4.0.3.txt
+  Upstream: https://github.com/brettwooldridge/HikariCP/tree/HikariCP-4.0.3
+
+Jackson databind/core 2.21.7 and annotations 2.21
+  Apache License, Version 2.0: META-INF/licenses/Apache-2.0.txt
+  All three original NOTICE contributions are retained in META-INF/NOTICE.
+  Jackson core includes FastDoubleParser and Schubfach code. Their full
+  copyright and license texts remain at:
+    META-INF/FastDoubleParser-LICENSE
+    META-INF/FastDoubleParser-ThirdParty-LICENSE
+    META-INF/Schubfach-LICENSE
+  Upstream: https://github.com/FasterXML
+
+SLF4J API 2.0.18 and simple 2.0.17
+  MIT license: META-INF/LICENSE.txt
+  Both artifacts carry the same copyright and license text.
+  Upstream: https://www.slf4j.org/
+
+SQLite JDBC 3.53.4.0
+  Driver Apache License, Version 2.0:
+    META-INF/maven/org.xerial/sqlite-jdbc/LICENSE
+  Legacy David Crawshaw BSD terms:
+    META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus
+  Upstream: https://github.com/xerial/sqlite-jdbc/tree/3.53.4.0
+  SQLite 3.53.4 deliverable code is dedicated to the public domain by its
+  authors: https://www.sqlite.org/copyright.html
+  This statement covers SQLite code, not every compiler/runtime constituent
+  of the 20 upstream native payloads. Native constituent/source/exception
+  verification remains separate from these driver license resources. Historical
+  source references to NestedVM do not establish that NestedVM is packaged.
+
+Test and build tools are not runtime dependencies and are not included here.

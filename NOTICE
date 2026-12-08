@@ -1,0 +1,32 @@
+Pabumo 0.1.0
+Copyright 2026 InsyticLabs
+
+Pabumo-owned code and documentation are licensed under the Apache License,
+Version 2.0. Third-party material retains its original copyright and terms;
+see THIRD_PARTY_NOTICES.md and the complete grants in licenses/.
+
+Pabumo is an independent project and is not an Apache Software Foundation
+project. This notice does not imply ASF endorsement or trademark permission.
+
+Source-distribution attribution:
+The Maven Wrapper script below was modified for Pabumo to keep wrapper and
+dependency downloads under the workspace .cache directory.
+
+Apache Maven Wrapper
+Copyright 2013-2022 The Apache Software Foundation
+
+This product includes software developed at
+The Apache Software Foundation (http://www.apache.org/).
+
+The original idea and initial implementation of the maven-wrapper module is derived 
+from the Gradle Wrapper which was written originally by Hans Dockter and Adam Murdoch.
+Copyright 2007 the original author or authors.
+
+The source includes the Next.js-generated apps/web/next-env.d.ts declarations.
+Copyright (c) 2025 Vercel, Inc. Its MIT grant is retained
+in licenses/Next-16.4.0-MIT.txt.
+
+QuickFIX/J supplies the dictionary and engine implementation at build/runtime.
+This product includes software developed by quickfixengine.org
+(http://www.quickfixengine.org/).
+Its full original terms are retained in licenses/QuickFIX-1.0.txt.

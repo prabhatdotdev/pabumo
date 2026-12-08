@@ -1,0 +1,19 @@
+Pabumo engine third-party acknowledgments
+
+QuickFIX/J 3.0.2
+This product includes software developed by quickfixengine.org (http://www.quickfixengine.org/).
+The full QuickFIX Software License, Version 1.0 is in META-INF/licenses/QuickFIX-1.0.txt.
+
+SQLite JDBC 3.53.4.0
+The applicable David Crawshaw attribution from its upstream NOTICE is retained here:
+This product includes the following softwares developed by David Crawshaw.
+See LICENSE.zentus file.
+The referenced file is included at META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus.
+
+META-INF/DEPENDENCIES.txt identifies the packaged runtime components and their
+license resources. Dependency NOTICE contributions follow below.
+Pabumo 0.1.0
+Copyright 2026 InsyticLabs
+Pabumo-owned code uses the Apache License, Version 2.0.
+Third-party material retains the separate terms identified below.
+

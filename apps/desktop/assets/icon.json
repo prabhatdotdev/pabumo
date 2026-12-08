@@ -1,0 +1,18 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:0.918,0.956,0.928,1"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "pabumo-mascot.png",
+          "name": "Pabumo"
+        }
+      ],
+      "shadow": { "kind": "neutral", "opacity": 0.18 },
+      "specular": true
+    }
+  ],
+  "supported-platforms": { "squares": ["macOS"] }
+}
