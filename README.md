@@ -4,6 +4,8 @@
 
 Pabumo is a local workspace for building, saving, and testing FIX 4.4 messages. You can validate a draft while disconnected, log on to a counterparty, send the message, and inspect the reply alongside the raw FIX traffic. The browser and macOS interfaces share a Java engine powered by QuickFIX/J. Each running instance supports one active initiator session.
 
+![Pabumo’s FIX editor with a validated EUR/USD QuoteRequest open from the FX spot collection](.github/images/quote-workspace.png)
+
 ## Quick start
 
 Use macOS or Linux, Node.js 24.14.1 or later, npm, and JDK 21 or later. The repository includes the Maven Wrapper. The first install and build need internet access to download dependencies.
@@ -36,6 +38,10 @@ The acceptor listens on `127.0.0.1:9876` and uses the reverse of the fresh profi
 3. In **R — QuoteRequest**, enter `EUR/USD` in **55 — Symbol** inside **146 — NoRelatedSym**. Keep **537 — QuoteType** at **0 — Indicative**. Leave **131 — QuoteReqID** blank to generate an ID when you send.
 4. Select **Validate**, then **Send message**. **Sent locally** confirms that the engine accepted the request. Open **Message history** to inspect the counterparty’s reply, or **Traffic** to see the sent and received FIX messages.
 5. Select **Save** to keep the request in a collection. Saving also works while disconnected. You can reopen the draft and send it again later.
+
+The local test acceptor returns a synthetic EUR/USD quote. **Message history** shows its bid and offer alongside the request ID.
+
+![Message history for RFQ-EURUSD-001 showing a bid of 1.10001 and an offer of 1.10003](.github/images/quote-response.png)
 
 ## What you can test
 
